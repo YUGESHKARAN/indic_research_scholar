@@ -4,6 +4,7 @@ import {
   FiBookOpen,
   FiChevronRight,
   FiFileText,
+  FiInfo,
   FiLogOut,
   FiMenu,
   FiPlus,
@@ -398,6 +399,15 @@ function WorkspaceShell() {
           </header>
 
           <main className="flex-1">
+            <div
+              role="status"
+              className="mx-4 my-3 flex items-center gap-2 rounded-lg border border-amber-300/15 bg-amber-300/[0.06] px-3 py-2 text-xs text-amber-100/80 md:mx-6"
+            >
+              <FiInfo className="shrink-0 text-amber-300/80" aria-hidden="true" />
+              <p>
+                Content Studio currently requires a local project setup. Production access is in progress.
+              </p>
+            </div>
             {activeId === 'qa' ? (
               <Retrieval embedded onControlsChange={handleQAControlsChange} />
             ) : activeId === 'shorts' ? (
